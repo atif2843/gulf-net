@@ -1,0 +1,120 @@
+- generic [ref=f24e2]:
+  - banner [ref=f24e3]:
+    - generic [ref=f24e4]:
+      - link "GULF NET home" [ref=f24e5] [cursor=pointer]:
+        - /url: "#home"
+        - generic [ref=f24e6]:
+          - strong [ref=f24e7]: GULF NET
+          - generic [ref=f24e8]: NETWORKING SOLUTION
+      - button "Open menu" [ref=f24e9] [cursor=pointer]
+  - main [ref=f24e12]:
+    - generic [ref=f24e574]:
+      - link "Enterprise Networking" [ref=f24e575] [cursor=pointer]:
+        - /url: "#/solutions/end-to-end-networks"
+        - generic [aria-hidden] [ref=f24e576]: ←
+        - text: Enterprise Networking
+      - generic [ref=f24e578]:
+        - generic [ref=f24e579]: GULF NET / ENTERPRISE NETWORKING
+        - heading [level=1] [ref=f24e581]:
+          - text: Network Design & Implementation
+          - emphasis [ref=f24e582]: .
+        - paragraph [ref=f24e583]: Network planning and implementation shaped around your sites and systems.
+        - link "Enquire about this service" [ref=f24e584] [cursor=pointer]:
+          - /url: mailto:info@gulf-net.com?subject=Enquiry%3A%20Network%20Design%20%26%20Implementation
+    - generic [ref=f24e597]:
+      - generic [ref=f24e598]:
+        - generic [ref=f24e599]: SERVICE OVERVIEW
+        - heading [level=2] [ref=f24e601]:
+          - text: About
+          - emphasis [ref=f24e602]: the service.
+        - paragraph [ref=f24e603]: Network design and implementation bring together the connections, routers, switches, and wireless technologies a facility needs. GULF NET considers the customer's requirements and selects suitable multi-vendor platforms.
+        - heading "What to consider" [level=3] [ref=f24e604]
+        - paragraph [ref=f24e605]: The layout of a facility, the number of users and devices, existing equipment, and future growth all influence network design. Discuss how wired, wireless, and branch connections should work together.
+      - generic [ref=f24e606]:
+        - generic [ref=f24e607]: AREAS OF FOCUS
+        - heading "What this service covers" [level=2] [ref=f24e609]
+        - list [ref=f24e610]:
+          - listitem [ref=f24e611]: Network and site requirements
+          - listitem [ref=f24e615]: Wired and wireless infrastructure
+          - listitem [ref=f24e619]: Routers, switches, and scalability
+    - generic [ref=f24e624]:
+      - generic [ref=f24e625]:
+        - generic [ref=f24e626]:
+          - generic [ref=f24e627]: KEEP EXPLORING
+          - heading "Related services" [level=2] [ref=f24e629]
+        - link "View all services ↗" [ref=f24e630] [cursor=pointer]:
+          - /url: "#service-directory"
+          - text: View all services
+          - generic [ref=f24e631]: ↗
+      - generic [ref=f24e632]:
+        - link [ref=f24e633] [cursor=pointer]:
+          - /url: "#/services/end-to-end-network-services"
+          - strong [ref=f24e634]: End-to-End Network Services
+        - link [ref=f24e637] [cursor=pointer]:
+          - /url: "#/services/lan-wlan-networks"
+          - strong [ref=f24e638]: LAN & WLAN Networks
+        - link [ref=f24e641] [cursor=pointer]:
+          - /url: "#/services/branch-connectivity"
+          - strong [ref=f24e642]: Branch Connectivity
+        - link [ref=f24e645] [cursor=pointer]:
+          - /url: "#/services/network-redundancy"
+          - strong [ref=f24e646]: Network Redundancy & Failover
+        - link [ref=f24e649] [cursor=pointer]:
+          - /url: "#/services/wireless-radio-links"
+          - strong [ref=f24e650]: Wireless Radio Links
+        - link [ref=f24e653] [cursor=pointer]:
+          - /url: "#/services/optical-fiber-management"
+          - strong [ref=f24e654]: Optical Fiber Services & Management
+        - link [ref=f24e657] [cursor=pointer]:
+          - /url: "#/services/copper-cabling"
+          - strong [ref=f24e658]: Copper Cabling & Infrastructure
+    - generic [ref=f24e662]:
+      - generic [ref=f24e663]:
+        - generic [ref=f24e664]: LET'S CONNECT
+        - heading "Let's discuss your requirements." [level=2] [ref=f24e666]
+      - link "Contact our team" [ref=f24e667] [cursor=pointer]:
+        - /url: mailto:info@gulf-net.com?subject=Enquiry%3A%20Network%20Design%20%26%20Implementation
+  - contentinfo [ref=f24e542]:
+    - generic [ref=f24e543]:
+      - generic [ref=f24e544]:
+        - link "GULF NET home" [ref=f24e545] [cursor=pointer]:
+          - /url: "#home"
+          - generic [ref=f24e546]:
+            - strong [ref=f24e547]: GULF NET
+            - generic [ref=f24e548]: NETWORKING SOLUTION
+        - paragraph [ref=f24e549]: Networking and IT solutions built around your business.
+      - generic [ref=f24e550]:
+        - heading "EXPLORE" [level=3] [ref=f24e551]
+        - link "Home" [ref=f24e552] [cursor=pointer]:
+          - /url: "#home"
+        - link "About" [ref=f24e553] [cursor=pointer]:
+          - /url: "#about"
+        - link "Services" [ref=f24e554] [cursor=pointer]:
+          - /url: "#solutions"
+        - link "QHSE" [ref=f24e555] [cursor=pointer]:
+          - /url: "#qhse"
+        - link "Contact" [ref=f24e556] [cursor=pointer]:
+          - /url: "#contact"
+      - generic [ref=f24e557]:
+        - heading "SERVICES" [level=3] [ref=f24e558]
+        - link "Internet & Connectivity" [ref=f24e559] [cursor=pointer]:
+          - /url: "#/solutions/internet-and-hosting"
+        - link "Enterprise Networking" [ref=f24e560] [cursor=pointer]:
+          - /url: "#/solutions/end-to-end-networks"
+        - link "Security Solutions" [ref=f24e561] [cursor=pointer]:
+          - /url: "#/solutions/security-and-protection"
+        - link "All Services" [ref=f24e562] [cursor=pointer]:
+          - /url: "#service-directory"
+      - generic [ref=f24e563]:
+        - heading "CONTACT" [level=3] [ref=f24e564]
+        - link "+966 13 362 7877" [ref=f24e565] [cursor=pointer]:
+          - /url: tel:+966133627877
+        - link "+966 53 933 1860" [ref=f24e566] [cursor=pointer]:
+          - /url: tel:+966539331860
+        - link "info@gulf-net.com" [ref=f24e567] [cursor=pointer]:
+          - /url: mailto:info@gulf-net.com
+        - paragraph [ref=f24e568]: P.O. Box 8816, Jubail City 35514,Kingdom of Saudi Arabia
+    - generic [ref=f24e569]:
+      - generic [ref=f24e570]: © 2026 GULF NET. All rights reserved.
+      - link "BACK TO TOP ↑" [ref=f24e571] [cursor=pointer]:
+        - /url: "#home"

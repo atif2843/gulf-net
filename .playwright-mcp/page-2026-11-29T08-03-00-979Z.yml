@@ -1,0 +1,69 @@
+- generic [ref=f2e2]:
+  - banner [ref=f2e3]:
+    - generic [ref=f2e4]:
+      - link "Gulf Net home" [ref=f2e5] [cursor=pointer]:
+        - /url: "#home"
+        - generic [ref=f2e10]:
+          - strong [ref=f2e11]: GULF NET
+          - generic [ref=f2e12]: NETWORKS & SOLUTIONS
+      - button "Open menu" [ref=f2e13] [cursor=pointer]
+  - main [ref=f2e16]:
+    - generic [ref=f2e319]:
+      - link "All solutions" [ref=f2e320] [cursor=pointer]:
+        - /url: "#solutions"
+        - generic [aria-hidden] [ref=f2e321]: ←
+        - text: All solutions
+      - generic [ref=f2e322]:
+        - generic [ref=f2e323]:
+          - generic [ref=f2e324]: GULF NET SOLUTIONS / 04
+          - heading [level=1] [ref=f2e326]:
+            - text: Fiber & Infrastructure
+            - emphasis [ref=f2e327]: .
+          - paragraph [ref=f2e328]: Optical fiber and structured cabling services that give your facility a strong, dependable foundation for growth.
+          - link "Discuss your requirements" [ref=f2e329] [cursor=pointer]:
+            - /url: "#contact"
+        - generic [ref=f2e339]: 04 / 06
+    - generic [ref=f2e341]:
+      - generic [ref=f2e342]:
+        - generic [ref=f2e343]: THE OVERVIEW
+        - heading [level=2] [ref=f2e345]:
+          - text: Built around
+          - emphasis [ref=f2e346]: your needs.
+        - paragraph [ref=f2e347]: A dependable network starts with the infrastructure beneath it. Gulf Net provides optical fiber services and cabling solutions to support facilities, enterprise networks, and internet service providers.
+        - generic [ref=f2e348]:
+          - generic [ref=f2e349]: Optical fiber
+          - generic [ref=f2e350]: Structured cabling
+          - generic [ref=f2e351]: Scalable
+      - generic [ref=f2e352]:
+        - generic [ref=f2e353]: WHAT WE OFFER
+        - article [ref=f2e355]:
+          - generic [ref=f2e356]: "01"
+          - generic [ref=f2e357]:
+            - heading "Optical fiber solutions" [level=3] [ref=f2e358]
+            - paragraph [ref=f2e359]: Fiber services and management solutions for network and enterprise environments.
+        - article [ref=f2e362]:
+          - generic [ref=f2e363]: "02"
+          - generic [ref=f2e364]:
+            - heading "Copper cabling" [level=3] [ref=f2e365]
+            - paragraph [ref=f2e366]: UTP cabling to connect equipment and services throughout your facility.
+        - article [ref=f2e369]:
+          - generic [ref=f2e370]: "03"
+          - generic [ref=f2e371]:
+            - heading "Infrastructure planning" [level=3] [ref=f2e372]
+            - paragraph [ref=f2e373]: Build a foundation that supports your connectivity needs and future growth.
+    - generic [ref=f2e377]:
+      - generic [ref=f2e378]:
+        - generic [ref=f2e379]: LET'S CONNECT
+        - heading "Let's find the right solution together." [level=2] [ref=f2e381]
+      - link "Talk to our team" [ref=f2e382] [cursor=pointer]:
+        - /url: mailto:info@gulf-net.com?subject=Gulf%20Net%20solution%20enquiry
+  - contentinfo [ref=f2e305]:
+    - generic [ref=f2e306]:
+      - link "Gulf Net home" [ref=f2e307] [cursor=pointer]:
+        - /url: "#home"
+        - generic [ref=f2e312]:
+          - strong [ref=f2e313]: GULF NET
+          - generic [ref=f2e314]: NETWORKS & SOLUTIONS
+      - generic [ref=f2e315]: © 2026 Gulf Net. Jubail, Saudi Arabia.
+      - link "BACK TO TOP ↑" [ref=f2e316] [cursor=pointer]:
+        - /url: "#home"

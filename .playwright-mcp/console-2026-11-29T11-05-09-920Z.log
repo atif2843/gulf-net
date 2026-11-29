@@ -1,0 +1,10 @@
+[     173ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=2680f65b:15802
+[    2704ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:8443/api/contact:1
+[    2821ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:8443/api/contact:1
+[  223762ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8443/src/index.css?t=1795950533630:1
+[  223762ms] [ERROR] [vite] Failed to reload /src/index.css. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8443/@vite/client:1011
+[  223762ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8443/@vite/client:1078
+[  225021ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=03143a50:15802
+[  322778ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8443/@vite/client:1078
+[  324015ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=03143a50:15802
+[  374908ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=03143a50:15802

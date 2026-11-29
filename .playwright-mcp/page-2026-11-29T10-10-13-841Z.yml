@@ -1,0 +1,472 @@
+- generic [ref=f24e2]:
+  - banner [ref=f24e3]:
+    - generic [ref=f24e4]:
+      - link "GULF NET home" [ref=f24e5] [cursor=pointer]:
+        - /url: "#home"
+        - generic [ref=f24e6]:
+          - strong [ref=f24e7]: GULF NET
+          - generic [ref=f24e8]: NETWORKING SOLUTION
+      - button "Open menu" [ref=f24e9] [cursor=pointer]
+  - main [ref=f24e12]:
+    - generic [ref=f24e672]:
+      - generic [ref=f24e673]:
+        - generic [ref=f24e674]: CONNECTED TO WHAT'S NEXT
+        - heading [level=1] [ref=f24e676]:
+          - text: Connectivitythat moves
+          - emphasis [ref=f24e677]: business forward.
+        - paragraph [ref=f24e678]: Reliable internet, intelligent networks, and IT solutions built around the way your business works.
+        - generic [ref=f24e679]:
+          - link "Discuss your project" [ref=f24e680] [cursor=pointer]:
+            - /url: "#solutions"
+          - link "Explore our services ↘" [ref=f24e683] [cursor=pointer]:
+            - /url: "#solutions"
+            - text: Explore our services
+            - generic [ref=f24e684]: ↘
+        - generic [ref=f24e685]: JUBAIL, KINGDOM OF SAUDI ARABIA
+      - generic "GULF NET's connected services" [ref=f24e689]:
+        - generic [ref=f24e693]: GULF NET
+        - generic "Internet & Connectivity" [ref=f24e696]
+        - generic "Enterprise Networking" [ref=f24e701]
+        - generic "IT Infrastructure & Data Centres" [ref=f24e708]
+        - generic "Cybersecurity & Physical Security" [ref=f24e714]
+        - generic "Communication & Collaboration" [ref=f24e719]
+        - generic "Software & Digital Solutions" [ref=f24e723]
+        - generic "Wi-Fi Hotspot Solutions" [ref=f24e728]
+        - generic "Operations, Maintenance & Consulting" [ref=f24e734]
+        - generic [ref=f24e739]: NETWORK ONLINE
+        - generic [ref=f24e741]:
+          - generic [ref=f24e742]: One connected world.
+          - generic [ref=f24e743]: Built around your business.
+    - region "Company highlights" [ref=f24e744]:
+      - generic [ref=f24e745]:
+        - paragraph [ref=f24e746]:
+          - generic [ref=f24e747]: 6+
+          - generic [ref=f24e748]: YEARS OF HANDS-ON, ACCORDINGTO OUR COMPANY PROFILE
+        - paragraph [ref=f24e749]:
+          - generic [ref=f24e750]: KSA
+          - generic [ref=f24e751]: BASED IN JUBAILSERVING ACROSS SAUDI ARABIA
+        - paragraph [ref=f24e752]:
+          - generic [ref=f24e753]: 360°
+          - generic [ref=f24e754]: CONNECTED THINKINGFROM DESIGN TO SUPPORT
+    - generic [ref=f24e756]:
+      - generic [ref=f24e757]:
+        - generic [ref=f24e759]:
+          - text: GULF
+          - generic [ref=f24e760]: NET
+        - generic [ref=f24e761]:
+          - generic [ref=f24e762]: CUSTOMERFOCUSED
+          - generic [ref=f24e763]: ×
+          - generic [ref=f24e764]: MULTI-VENDORSOLUTIONS
+        - generic [ref=f24e765]: EASTERN REGION · SAUDI ARABIA
+      - generic [ref=f24e766]:
+        - generic [ref=f24e767]: WHO WE ARE
+        - heading [level=2] [ref=f24e769]:
+          - text: Your networkshould work
+          - emphasis [ref=f24e770]: as hard as you do.
+        - paragraph [ref=f24e771]: GULF NET delivers end-to-end network services and IT solutions for enterprises, small and medium businesses, and data centres. Our company profile describes more than six years of hands-on network services experience.
+        - paragraph [ref=f24e772]: Operating from Saudi Arabia's Eastern Region and serving the Central and Western regions, we consider each customer's requirements, quality, and scalability when selecting multi-vendor solutions.
+        - link "What guides us ↘" [ref=f24e773] [cursor=pointer]:
+          - /url: "#approach"
+          - text: What guides us
+          - generic [ref=f24e774]: ↘
+    - generic [ref=f24e776]:
+      - generic [ref=f24e777]:
+        - generic [ref=f24e778]:
+          - generic [ref=f24e779]: PRODUCTS & SERVICES
+          - heading [level=2] [ref=f24e781]:
+            - text: Built to keepyou
+            - emphasis [ref=f24e782]: connected.
+        - paragraph [ref=f24e783]: Our work spans internet services, professional networking, custom software, and operations and maintenance. Explore our eight service areas below.
+      - generic [ref=f24e784]:
+        - article [ref=f24e785]:
+          - generic [ref=f24e786]: "01"
+          - heading [level=3] [ref=f24e792]:
+            - link "Internet & Connectivity" [ref=f24e793] [cursor=pointer]:
+              - /url: "#/solutions/internet-and-hosting"
+          - paragraph [ref=f24e794]: Internet access, dedicated connectivity, and hosting services for businesses and homes.
+          - generic [ref=f24e795]:
+            - generic [ref=f24e796]: Broadband
+            - generic [ref=f24e797]: Dedicated internet
+            - generic [ref=f24e798]: Hosting
+          - link "Learn about Internet & Connectivity" [ref=f24e799] [cursor=pointer]:
+            - /url: "#/solutions/internet-and-hosting"
+        - article [ref=f24e802]:
+          - generic [ref=f24e803]: "02"
+          - heading [level=3] [ref=f24e811]:
+            - link "Enterprise Networking" [ref=f24e812] [cursor=pointer]:
+              - /url: "#/solutions/end-to-end-networks"
+          - paragraph [ref=f24e813]: Connect sites, people, and systems with networks designed around your requirements.
+          - generic [ref=f24e814]:
+            - generic [ref=f24e815]: LAN / WLAN
+            - generic [ref=f24e816]: Fibre
+            - generic [ref=f24e817]: Branch links
+          - link "Learn about Enterprise Networking" [ref=f24e818] [cursor=pointer]:
+            - /url: "#/solutions/end-to-end-networks"
+        - article [ref=f24e821]:
+          - generic [ref=f24e822]: "03"
+          - heading [level=3] [ref=f24e829]:
+            - link "IT Infrastructure & Data Centres" [ref=f24e830] [cursor=pointer]:
+              - /url: "#/solutions/it-and-operations-support"
+          - paragraph [ref=f24e831]: Data centre, server, cloud, and hardware solutions for your IT environment.
+          - generic [ref=f24e832]:
+            - generic [ref=f24e833]: Data centres
+            - generic [ref=f24e834]: Servers
+            - generic [ref=f24e835]: Cloud
+          - link "Learn about IT Infrastructure & Data Centres" [ref=f24e836] [cursor=pointer]:
+            - /url: "#/solutions/it-and-operations-support"
+        - article [ref=f24e839]:
+          - generic [ref=f24e840]: "04"
+          - heading [level=3] [ref=f24e846]:
+            - link "Cybersecurity & Physical Security" [ref=f24e847] [cursor=pointer]:
+              - /url: "#/solutions/security-and-protection"
+          - paragraph [ref=f24e848]: Security solutions that help protect networks, systems, facilities, and information.
+          - generic [ref=f24e849]:
+            - generic [ref=f24e850]: Firewalls
+            - generic [ref=f24e851]: Protection
+            - generic [ref=f24e852]: CCTV
+          - link "Learn about Cybersecurity & Physical Security" [ref=f24e853] [cursor=pointer]:
+            - /url: "#/solutions/security-and-protection"
+        - article [ref=f24e856]:
+          - generic [ref=f24e857]: "05"
+          - heading [level=3] [ref=f24e862]:
+            - link "Communication & Collaboration" [ref=f24e863] [cursor=pointer]:
+              - /url: "#/solutions/communications-and-collaboration"
+          - paragraph [ref=f24e864]: Business telephone, call management, email, and meeting solutions for connected teams.
+          - generic [ref=f24e865]:
+            - generic [ref=f24e866]: Telephone
+            - generic [ref=f24e867]: Call management
+            - generic [ref=f24e868]: Meetings
+          - link "Learn about Communication & Collaboration" [ref=f24e869] [cursor=pointer]:
+            - /url: "#/solutions/communications-and-collaboration"
+        - article [ref=f24e872]:
+          - generic [ref=f24e873]: "06"
+          - heading [level=3] [ref=f24e879]:
+            - link "Software & Digital Solutions" [ref=f24e880] [cursor=pointer]:
+              - /url: "#/solutions/software-design-and-development"
+          - paragraph [ref=f24e881]: Custom applications, websites, e-commerce, and business software consultancy.
+          - generic [ref=f24e882]:
+            - generic [ref=f24e883]: Applications
+            - generic [ref=f24e884]: Websites
+            - generic [ref=f24e885]: Consultancy
+          - link "Learn about Software & Digital Solutions" [ref=f24e886] [cursor=pointer]:
+            - /url: "#/solutions/software-design-and-development"
+        - article [ref=f24e889]:
+          - generic [ref=f24e890]: "07"
+          - heading [level=3] [ref=f24e897]:
+            - link "Wi-Fi Hotspot Solutions" [ref=f24e898] [cursor=pointer]:
+              - /url: "#/solutions/wifi-hotspots"
+          - paragraph [ref=f24e899]: Centralized wireless access for public venues and other shared spaces.
+          - generic [ref=f24e900]:
+            - generic [ref=f24e901]: Public venues
+            - generic [ref=f24e902]: Wireless access
+            - generic [ref=f24e903]: Hotspots
+          - link "Learn about Wi-Fi Hotspot Solutions" [ref=f24e904] [cursor=pointer]:
+            - /url: "#/solutions/wifi-hotspots"
+        - article [ref=f24e907]:
+          - generic [ref=f24e908]: "08"
+          - heading [level=3] [ref=f24e915]:
+            - link "Operations, Maintenance & Consulting" [ref=f24e916] [cursor=pointer]:
+              - /url: "#/solutions/operations-and-consulting"
+          - paragraph [ref=f24e917]: Technical guidance, monitoring, and maintenance support for your facilities and IT systems.
+          - generic [ref=f24e918]:
+            - generic [ref=f24e919]: Maintenance
+            - generic [ref=f24e920]: Monitoring
+            - generic [ref=f24e921]: Consulting
+          - link "Learn about Operations, Maintenance & Consulting" [ref=f24e922] [cursor=pointer]:
+            - /url: "#/solutions/operations-and-consulting"
+      - generic [ref=f24e925]:
+        - paragraph [ref=f24e927]: One partner. A complete picture. Multi-vendor expertise lets us recommend solutions around your needs.
+        - link "Talk to our team ↗" [ref=f24e928] [cursor=pointer]:
+          - /url: "#contact"
+          - text: Talk to our team
+          - generic [ref=f24e929]: ↗
+      - generic [ref=f24e930]:
+        - generic [ref=f24e931]:
+          - generic [ref=f24e932]:
+            - generic [ref=f24e933]: FEATURED SOLUTIONS
+            - generic [ref=f24e935]:
+              - generic [ref=f24e936]: OUR APPROACH
+              - heading [level=2] [ref=f24e938]:
+                - text: Built around
+                - emphasis [ref=f24e939]: your requirements.
+              - generic [ref=f24e940]:
+                - article [ref=f24e941]:
+                  - text: "01"
+                  - heading "Understand" [level=3] [ref=f24e942]
+                  - paragraph [ref=f24e943]: We start with your sites, systems, and business needs.
+                - article [ref=f24e944]:
+                  - text: "02"
+                  - heading "Select" [level=3] [ref=f24e945]
+                  - paragraph [ref=f24e946]: We consider multi-vendor options, quality, and scalability.
+                - article [ref=f24e947]:
+                  - text: "03"
+                  - heading "Support" [level=3] [ref=f24e948]
+                  - paragraph [ref=f24e949]: We discuss implementation, maintenance, and ongoing support requirements.
+            - heading [level=2] [ref=f24e950]:
+              - text: Connections that
+              - emphasis [ref=f24e951]: work harder.
+          - paragraph [ref=f24e952]: Explore key connectivity and networking services, from dedicated access to fibre and wireless.
+        - generic [ref=f24e953]:
+          - link "Dedicated Internet Access Exclusive internet bandwidth for organizations with critical connectivity needs. Explore service ↗" [ref=f24e954] [cursor=pointer]:
+            - /url: "#/services/dedicated-internet-access"
+            - strong [ref=f24e955]: Dedicated Internet Access
+            - generic [ref=f24e956]: Exclusive internet bandwidth for organizations with critical connectivity needs.
+            - generic [ref=f24e957]: Explore service ↗
+          - link "Network Redundancy & Failover Routing, switching, and failover solutions for network continuity. Explore service ↗" [ref=f24e958] [cursor=pointer]:
+            - /url: "#/services/network-redundancy"
+            - strong [ref=f24e959]: Network Redundancy & Failover
+            - generic [ref=f24e960]: Routing, switching, and failover solutions for network continuity.
+            - generic [ref=f24e961]: Explore service ↗
+          - link "WiFi Hotspot Systems Centralized wireless hotspot systems for public and business spaces. Explore service ↗" [ref=f24e962] [cursor=pointer]:
+            - /url: "#/services/wifi-hotspot"
+            - strong [ref=f24e963]: WiFi Hotspot Systems
+            - generic [ref=f24e964]: Centralized wireless hotspot systems for public and business spaces.
+            - generic [ref=f24e965]: Explore service ↗
+          - link "Optical Fiber Services & Management Optical fiber services and infrastructure management solutions. Explore service ↗" [ref=f24e966] [cursor=pointer]:
+            - /url: "#/services/optical-fiber-management"
+            - strong [ref=f24e967]: Optical Fiber Services & Management
+            - generic [ref=f24e968]: Optical fiber services and infrastructure management solutions.
+            - generic [ref=f24e969]: Explore service ↗
+      - generic [ref=f24e970]:
+        - generic [ref=f24e971]:
+          - generic [ref=f24e972]:
+            - generic [ref=f24e973]: SERVICE DIRECTORY
+            - heading [level=2] [ref=f24e975]:
+              - text: Explore every
+              - emphasis [ref=f24e976]: service.
+          - paragraph [ref=f24e977]: Discover the details of each offering, from connectivity and security to software and ongoing IT support.
+        - generic [ref=f24e978]:
+          - group [ref=f24e979]:
+            - generic "Internet & Connectivity 9 services" [ref=f24e980] [cursor=pointer]:
+              - generic [ref=f24e985]:
+                - strong [ref=f24e986]: Internet & Connectivity
+                - generic [ref=f24e987]: 9 services
+              - generic [aria-hidden] [ref=f24e988]: +
+          - group [ref=f24e989]:
+            - generic "Enterprise Networking 8 services" [ref=f24e990] [cursor=pointer]:
+              - generic [ref=f24e997]:
+                - strong [ref=f24e998]: Enterprise Networking
+                - generic [ref=f24e999]: 8 services
+              - generic [aria-hidden] [ref=f24e1000]: +
+          - group [ref=f24e1001]:
+            - generic "IT Infrastructure & Data Centres 6 services" [ref=f24e1002] [cursor=pointer]:
+              - generic [ref=f24e1008]:
+                - strong [ref=f24e1009]: IT Infrastructure & Data Centres
+                - generic [ref=f24e1010]: 6 services
+              - generic [aria-hidden] [ref=f24e1011]: +
+          - group [ref=f24e1012]:
+            - generic "Cybersecurity & Physical Security 9 services" [ref=f24e1013] [cursor=pointer]:
+              - generic [ref=f24e1018]:
+                - strong [ref=f24e1019]: Cybersecurity & Physical Security
+                - generic [ref=f24e1020]: 9 services
+              - generic [aria-hidden] [ref=f24e1021]: +
+          - group [ref=f24e1022]:
+            - generic "Communication & Collaboration 1 service" [ref=f24e1023] [cursor=pointer]:
+              - generic [ref=f24e1027]:
+                - strong [ref=f24e1028]: Communication & Collaboration
+                - generic [ref=f24e1029]: 1 service
+              - generic [aria-hidden] [ref=f24e1030]: +
+          - group [ref=f24e1031]:
+            - generic "Software & Digital Solutions 6 services" [ref=f24e1032] [cursor=pointer]:
+              - generic [ref=f24e1037]:
+                - strong [ref=f24e1038]: Software & Digital Solutions
+                - generic [ref=f24e1039]: 6 services
+              - generic [aria-hidden] [ref=f24e1040]: +
+          - group [ref=f24e1041]:
+            - generic "Wi-Fi Hotspot Solutions 1 service" [ref=f24e1042] [cursor=pointer]:
+              - generic [ref=f24e1048]:
+                - strong [ref=f24e1049]: Wi-Fi Hotspot Solutions
+                - generic [ref=f24e1050]: 1 service
+              - generic [aria-hidden] [ref=f24e1051]: +
+          - group [ref=f24e1052]:
+            - generic "Operations, Maintenance & Consulting 3 services" [ref=f24e1053] [cursor=pointer]:
+              - generic [ref=f24e1059]:
+                - strong [ref=f24e1060]: Operations, Maintenance & Consulting
+                - generic [ref=f24e1061]: 3 services
+              - generic [aria-hidden] [ref=f24e1062]: +
+    - generic [ref=f24e1064]:
+      - generic [ref=f24e1065]:
+        - generic [ref=f24e1066]:
+          - generic [ref=f24e1067]: WHO WE SERVE
+          - heading [level=2] [ref=f24e1069]:
+            - text: Solutions for
+            - emphasis [ref=f24e1070]: your world.
+        - paragraph [ref=f24e1071]: Our services are designed around the requirements of different organizations and environments.
+      - generic [ref=f24e1072]:
+        - article [ref=f24e1073]:
+          - heading "Enterprise & corporate organizations" [level=3] [ref=f24e1074]
+          - paragraph [ref=f24e1075]: Networks and IT systems tailored to operational needs.
+        - article [ref=f24e1076]:
+          - heading "Small & medium businesses" [level=3] [ref=f24e1077]
+          - paragraph [ref=f24e1078]: Connectivity and support that consider the needs of growing teams.
+        - article [ref=f24e1079]:
+          - heading "Data centres" [level=3] [ref=f24e1080]
+          - paragraph [ref=f24e1081]: Infrastructure, connectivity, monitoring, and maintenance support.
+        - article [ref=f24e1082]:
+          - heading "ISPs & wireless providers" [level=3] [ref=f24e1083]
+          - paragraph [ref=f24e1084]: Fibre, radio links, and network solutions for service providers.
+        - article [ref=f24e1085]:
+          - heading "Public venues" [level=3] [ref=f24e1086]
+          - paragraph [ref=f24e1087]: Wi-Fi hotspot solutions for spaces such as restaurants, airports, and parks.
+    - generic [ref=f24e1089]:
+      - generic [ref=f24e1090]:
+        - generic [ref=f24e1091]:
+          - generic [ref=f24e1092]: HOW WE WORK
+          - heading [level=2] [ref=f24e1094]:
+            - text: Good connectionsstart with
+            - emphasis [ref=f24e1095]: good values.
+        - paragraph [ref=f24e1096]: Our vision is to establish a standard-setting, world-class internet service provider whose services and brand are accepted in Saudi Arabia and beyond. We value collaboration, problem-solving, learning, and client satisfaction.
+      - generic [ref=f24e1097]:
+        - generic [ref=f24e1098]:
+          - text: “
+          - paragraph [ref=f24e1099]: To provide reliable, secure, and fast internet and related services that help businesses, individuals, and non-profit organizations connect, promote their brands, and reach customers around the world.
+          - generic [ref=f24e1100]: OUR MISSION
+          - generic [ref=f24e1102]: GULF NET
+        - generic [ref=f24e1103]:
+          - article [ref=f24e1104]:
+            - text: "01"
+            - heading "Safety" [level=3] [ref=f24e1105]
+            - paragraph [ref=f24e1106]: We work toward an incident-free workplace and empower everyone to stop work when something feels unsafe.
+          - article [ref=f24e1107]:
+            - text: "02"
+            - heading "Performance" [level=3] [ref=f24e1108]
+            - paragraph [ref=f24e1109]: We focus on the outcomes clients need, with dependable delivery and a commitment to doing the work well.
+          - article [ref=f24e1110]:
+            - text: "03"
+            - heading "Collaboration" [level=3] [ref=f24e1111]
+            - paragraph [ref=f24e1112]: We work openly with clients, partners, and suppliers to deliver stronger, more considered solutions.
+          - article [ref=f24e1113]:
+            - text: "04"
+            - heading "Innovation" [level=3] [ref=f24e1114]
+            - paragraph [ref=f24e1115]: We bring technology, people, and partnerships together to make solutions smarter and simpler.
+    - generic [ref=f24e1117]:
+      - generic [ref=f24e1118]:
+        - generic [ref=f24e1119]:
+          - generic [ref=f24e1120]: QUALITY · HEALTH · SAFETY · ENVIRONMENT
+          - heading [level=2] [ref=f24e1122]:
+            - text: Responsibility in
+            - emphasis [ref=f24e1123]: everything we do.
+        - paragraph [ref=f24e1124]: GULF NET is committed to working towards an incident-free workplace and a safe environment for everyone affected by its activities.
+      - generic [ref=f24e1125]:
+        - article [ref=f24e1126]:
+          - heading "Safety & people" [level=3] [ref=f24e1127]
+          - paragraph [ref=f24e1128]: Promoting safe work, training and emergency readiness, with the ability to stop work when it feels unsafe.
+        - article [ref=f24e1129]:
+          - heading "Managing risk" [level=3] [ref=f24e1130]
+          - paragraph [ref=f24e1131]: Working with clients and partners to identify and manage risks, follow controlled procedures, and comply with applicable laws.
+        - article [ref=f24e1132]:
+          - heading "Learning & improvement" [level=3] [ref=f24e1133]
+          - paragraph [ref=f24e1134]: Investigating incidents, sharing experience, and improving QHSE measures while considering environmental responsibilities.
+    - generic [ref=f24e1135]:
+      - generic [ref=f24e1137]:
+        - generic [ref=f24e1138]:
+          - generic [ref=f24e1139]: LET'S CONNECT
+          - heading [level=2] [ref=f24e1141]:
+            - text: Let's makeyour next move
+            - emphasis [ref=f24e1142]: your best one.
+          - paragraph [ref=f24e1143]: Tell us what you need. We'll help you find a practical way forward.
+          - link "Start a conversation" [ref=f24e1144] [cursor=pointer]:
+            - /url: mailto:info@gulf-net.com
+        - generic [ref=f24e1147]:
+          - link "GULF NET home" [ref=f24e1148] [cursor=pointer]:
+            - /url: "#home"
+            - generic [ref=f24e1149]:
+              - strong [ref=f24e1150]: GULF NET
+              - generic [ref=f24e1151]: NETWORKING SOLUTION
+          - generic [ref=f24e1156]:
+            - generic [ref=f24e1157]: FIND US
+            - paragraph [ref=f24e1158]: P.O. Box 8816, Jubail City 35514Kingdom of Saudi Arabia
+          - generic [ref=f24e1162]:
+            - generic [ref=f24e1163]: CALL US
+            - link "+966 13 362 7877" [ref=f24e1164] [cursor=pointer]:
+              - /url: tel:+966133627877
+            - link "+966 53 933 1860" [ref=f24e1165] [cursor=pointer]:
+              - /url: tel:+966539331860
+          - generic [ref=f24e1170]:
+            - generic [ref=f24e1171]: EMAIL US
+            - link "info@gulf-net.com" [ref=f24e1172] [cursor=pointer]:
+              - /url: mailto:info@gulf-net.com
+          - link "WWW.GULF-NET.COM" [ref=f24e1173] [cursor=pointer]:
+            - /url: https://www.gulf-net.com
+      - generic [ref=f24e1177]:
+        - generic [ref=f24e1178]:
+          - generic [ref=f24e1179]: PROJECT ENQUIRY
+          - heading "Tell us what you need." [level=3] [ref=f24e1181]
+          - paragraph [ref=f24e1182]: Fields marked * are required.
+        - generic [ref=f24e1183]:
+          - generic [ref=f24e1184]:
+            - text: Name *
+            - textbox "Name *" [ref=f24e1185]
+          - generic [ref=f24e1186]:
+            - text: Company
+            - textbox "Company" [ref=f24e1187]
+          - generic [ref=f24e1188]:
+            - text: Email *
+            - textbox "Email *" [ref=f24e1189]
+          - generic [ref=f24e1190]:
+            - text: Phone
+            - textbox "Phone" [ref=f24e1191]
+          - generic [ref=f24e1192]:
+            - text: Service of interest *
+            - combobox "Service of interest *" [ref=f24e1193]:
+              - option "Select a service area" [disabled] [selected]
+              - option "Internet & Connectivity"
+              - option "Enterprise Networking"
+              - option "IT Infrastructure & Data Centres"
+              - option "Cybersecurity & Physical Security"
+              - option "Communication & Collaboration"
+              - option "Software & Digital Solutions"
+              - option "Wi-Fi Hotspot Solutions"
+              - option "Operations, Maintenance & Consulting"
+          - generic [ref=f24e1194]:
+            - text: Message *
+            - textbox "Message *" [ref=f24e1195]
+        - paragraph [ref=f24e1196]: Your details are used to prepare an email in your own email app. This website does not submit or store the form. Please avoid including sensitive information.
+        - button "Prepare email" [ref=f24e1197] [cursor=pointer]:
+          - text: Prepare email
+          - generic [aria-hidden] [ref=f24e1198]: →
+      - generic: GULF NET
+  - contentinfo [ref=f24e542]:
+    - generic [ref=f24e543]:
+      - generic [ref=f24e544]:
+        - link "GULF NET home" [ref=f24e545] [cursor=pointer]:
+          - /url: "#home"
+          - generic [ref=f24e546]:
+            - strong [ref=f24e547]: GULF NET
+            - generic [ref=f24e548]: NETWORKING SOLUTION
+        - paragraph [ref=f24e549]: Networking and IT solutions built around your business.
+      - generic [ref=f24e550]:
+        - heading "EXPLORE" [level=3] [ref=f24e551]
+        - link "Home" [ref=f24e552] [cursor=pointer]:
+          - /url: "#home"
+        - link "About" [ref=f24e553] [cursor=pointer]:
+          - /url: "#about"
+        - link "Services" [ref=f24e554] [cursor=pointer]:
+          - /url: "#solutions"
+        - link "QHSE" [ref=f24e555] [cursor=pointer]:
+          - /url: "#qhse"
+        - link "Contact" [ref=f24e556] [cursor=pointer]:
+          - /url: "#contact"
+      - generic [ref=f24e557]:
+        - heading "SERVICES" [level=3] [ref=f24e558]
+        - link "Internet & Connectivity" [ref=f24e559] [cursor=pointer]:
+          - /url: "#/solutions/internet-and-hosting"
+        - link "Enterprise Networking" [ref=f24e560] [cursor=pointer]:
+          - /url: "#/solutions/end-to-end-networks"
+        - link "Security Solutions" [ref=f24e561] [cursor=pointer]:
+          - /url: "#/solutions/security-and-protection"
+        - link "All Services" [ref=f24e562] [cursor=pointer]:
+          - /url: "#service-directory"
+      - generic [ref=f24e563]:
+        - heading "CONTACT" [level=3] [ref=f24e564]
+        - link "+966 13 362 7877" [ref=f24e565] [cursor=pointer]:
+          - /url: tel:+966133627877
+        - link "+966 53 933 1860" [ref=f24e566] [cursor=pointer]:
+          - /url: tel:+966539331860
+        - link "info@gulf-net.com" [ref=f24e567] [cursor=pointer]:
+          - /url: mailto:info@gulf-net.com
+        - paragraph [ref=f24e568]: P.O. Box 8816, Jubail City 35514,Kingdom of Saudi Arabia
+    - generic [ref=f24e569]:
+      - generic [ref=f24e570]: © 2026 GULF NET. All rights reserved.
+      - link "BACK TO TOP ↑" [ref=f24e571] [cursor=pointer]:
+        - /url: "#home"

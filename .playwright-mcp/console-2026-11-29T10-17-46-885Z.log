@@ -1,0 +1,29 @@
+[     122ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=664df85f:15802
+[   33053ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=664df85f:15802
+[   70010ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=664df85f:15802
+[   71249ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=664df85f:15802
+[  112736ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=664df85f:15802
+[  113108ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=664df85f:15802
+[  123563ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=664df85f:15802
+[  136859ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=664df85f:15802
+[  150116ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=664df85f:15802
+[ 1121315ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8443/@vite/client:1078
+[ 1122624ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=5abc9160:15802
+[ 1159190ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8443/@vite/client:1078
+[ 1160422ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=6cb1640b:15802
+[ 1163828ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8443/@vite/client:1078
+[ 1164998ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=6cb1640b:15802
+[ 1174502ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8443/@vite/client:1078
+[ 1175662ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=6cb1640b:15802
+[ 1175813ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8443/@vite/client:1078
+[ 1176972ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=6cb1640b:15802
+[ 1187356ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8443/@vite/client:1078
+[ 1188530ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=6cb1640b:15802
+[ 1443590ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=6cb1640b:15802
+[ 1479388ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:8443/api/contact:1
+[ 2076297ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8443/@vite/client:1078
+[ 2077580ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=5dd2afbd:15802
+[ 2102851ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8443/@vite/client:1078
+[ 2104089ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=03143a50:15802
+[ 2293819ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8443/@vite/client:1078
+[ 2295219ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=0f5e6466:15802

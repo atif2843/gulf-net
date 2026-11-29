@@ -1,0 +1,11 @@
+{
+  "title": "GULF NET | Networking Solution",
+  "description": "GULF NET provides networking, internet connectivity, IT infrastructure and security solutions in Saudi Arabia.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

@@ -1,0 +1,7 @@
+[      72ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=664df85f:15802
+[ 1126717ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8443/@vite/client:1078
+[ 1631955ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=664df85f:15802
+[ 1635802ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8443/@vite/client:1078
+[ 4330059ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8443/node_modules/.vite/deps/react-dom_client.js?v=664df85f:15802
+[ 4669280ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:8443/src/index.css?t=1795944272022:1
+[ 4669280ms] [ERROR] [vite] Failed to reload /src/index.css. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8443/@vite/client:1011
