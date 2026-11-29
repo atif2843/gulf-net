@@ -1,7 +1,7 @@
 import type { IncomingMessage, ServerResponse } from "node:http";
 import { Resend } from "resend";
 import { solutions } from "../src/data/solutions.ts";
-import { confirmationEmail } from "./confirmationEmail.ts";
+import { confirmationEmail } from "../src/server/confirmationEmail.ts";
 
 type ContactRequest = IncomingMessage & { body?: unknown };
 

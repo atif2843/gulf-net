@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/contact.ts": {
+      "includeFiles": "src/{data/solutions.ts,server/confirmationEmail.ts}"
+    }
+  }
+}
