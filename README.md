@@ -6,6 +6,10 @@ Install dependencies with `npm install`, start the site with `npm run dev`, and 
 
 Vite uses port `8443` by default; set `PORT` to change it. `FIGMA_DEV_SERVER_HOST` controls the development server host, and `FIGMA_PUBLIC_URL` sets the build's public base path when needed.
 
+## Analytics
+
+The site loads Google Tag Manager container `GTM-TSHRT3CT`. Configure and publish a Google tag with the GA4 measurement ID in that container; installing the container alone does not enable GA4. Configure and verify page views for the hash-based service and solution routes in GA4 or Tag Manager, avoiding duplicate page views if both are configured. Section anchor changes should not be counted as separate pages. Review consent requirements before enabling analytics for visitors.
+
 ## Deployment and enquiries
 
 Deploy the project to Vercel using the Vite framework preset, with `npm run build` and `dist` as the output directory. Vercel also deploys `api/contact.ts` as a serverless function; deploying only `dist` to a static host does not provide the contact endpoint. The Vercel configuration includes the function's TypeScript dependencies, and the project selects Node.js 24 to run them. Service URLs use hash-based client-side routing, so they do not need server-side route rewrites. Because those URLs share one HTML document, search engines and social previews may not see individual service metadata; use server-rendered or pre-rendered routes before relying on page-specific SEO.
