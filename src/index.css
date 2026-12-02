@@ -2906,3 +2906,76 @@ svg {
     animation: none;
   }
 }
+
+/* Readability: body copy was 8-14px. These overrides raise paragraph, link and label sizes site-wide. */
+.hero-copy > p,
+.contact-copy > p,
+.section-heading > p,
+.directory-heading > p,
+.about-copy > p,
+.solution-hero-grid > div:first-child > p,
+.solution-overview > p,
+.enquiry-dialog p {
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.solution-card > p,
+.solution-footnote > p,
+.working-steps p,
+.qhse-grid p,
+.values-grid p,
+.qhse-note p,
+.footer-content p,
+.analytics-consent,
+.solution-capabilities p,
+.service-focus li,
+.featured-grid a > span:not(.featured-link),
+.enquiry-privacy {
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.intro-shell > p > span:last-child,
+.qhse-note > div:nth-child(2) > span {
+  font-size: 12px;
+}
+
+.primary-nav > a:not(.nav-cta),
+.services-nav-toggle,
+.services-menu-links a,
+.directory-links a,
+.contact-detail a,
+.solution-back {
+  font-size: 14px;
+}
+
+.button,
+.text-link,
+.solution-footnote .text-link,
+.enquiry-fields label,
+.service-detail-link,
+.featured-link,
+.working-steps span,
+.directory-groups summary small,
+.solution-capabilities article > span,
+.services-menu-heading a {
+  font-size: 13px;
+}
+
+.eyebrow,
+.services-menu-heading span,
+.solution-tags span,
+.service-categories span,
+.contact-detail small,
+.contact-website,
+.footer-content h3,
+.footer-bottom,
+.hero-location,
+.about-stamp span,
+.about-coordinates,
+.statement-caption,
+.contact-map > div,
+.hero-index {
+  font-size: 11px;
+}
