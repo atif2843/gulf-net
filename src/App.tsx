@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import { gulfServices, serviceConsiderations } from "./data/gulfServices";
 import { solutions } from "./data/solutions";
 import { ContactForm } from "./components/forms/ContactForm";
+import { AnalyticsConsent } from "./components/AnalyticsConsent";
+import { trackAnalyticsEvent } from "./utils/analytics";
 
 const navigation = [
   ["Home", "#home"],
@@ -398,6 +400,7 @@ function App() {
   const menuToggleRef = useRef<HTMLButtonElement>(null);
   const servicesToggleRef = useRef<HTMLButtonElement>(null);
   const [hash, setHash] = useState(window.location.hash);
+  const trackedServiceRef = useRef<string | null>(null);
   const isSolutionRoute = hash.startsWith("#/solutions/");
   const isServiceRoute = hash.startsWith("#/services/");
   const isDetailRoute = isSolutionRoute || isServiceRoute;
@@ -427,6 +430,21 @@ function App() {
     window.addEventListener("hashchange", handleHashChange);
     return () => window.removeEventListener("hashchange", handleHashChange);
   }, []);
+
+  useEffect(() => {
+    if (!selectedService && !selectedSolution) {
+      trackedServiceRef.current = null;
+      return;
+    }
+    const trackView = () => {
+      if (trackedServiceRef.current !== hash && trackAnalyticsEvent("view_service")) {
+        trackedServiceRef.current = hash;
+      }
+    };
+    trackView();
+    window.addEventListener("analytics-consent-change", trackView);
+    return () => window.removeEventListener("analytics-consent-change", trackView);
+  }, [hash, selectedService, selectedSolution]);
 
   useEffect(() => {
     if (!menuOpen && !servicesOpen) return;
@@ -1151,6 +1169,7 @@ function App() {
         </div>
         <div className="section-shell footer-bottom">
           <span>© {new Date().getFullYear()} GULF NET. All rights reserved.</span>
+          <AnalyticsConsent />
           <a href="#home" className="back-top">
             BACK TO TOP ↑
           </a>

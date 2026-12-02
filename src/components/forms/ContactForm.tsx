@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { solutions } from "../../data/solutions";
+import { trackAnalyticsEvent } from "../../utils/analytics";
 
 export function ContactForm() {
   const [sending, setSending] = useState(false);
@@ -8,6 +9,7 @@ export function ContactForm() {
   );
   const dialogRef = useRef<HTMLDialogElement>(null);
   const invalidFieldRef = useRef<HTMLElement | null>(null);
+  const startedRef = useRef(false);
 
   useEffect(() => {
     if (result && dialogRef.current && !dialogRef.current.open) {
@@ -74,6 +76,8 @@ export function ContactForm() {
       ) {
         throw new Error("Enquiry could not be confirmed.");
       }
+      trackAnalyticsEvent("generate_lead");
+      startedRef.current = false;
       form.reset();
       setResult({
         title: "Enquiry submitted",
@@ -104,7 +108,15 @@ export function ContactForm() {
         <h3>Tell us what you need.</h3>
         <p>Fields marked * are required.</p>
       </div>
-      <fieldset className="enquiry-fields" disabled={sending}>
+      <fieldset
+        className="enquiry-fields"
+        disabled={sending}
+        onFocus={() => {
+          if (!startedRef.current) {
+            startedRef.current = trackAnalyticsEvent("contact_form_start");
+          }
+        }}
+      >
         <label>
           Name *<input name="name" autoComplete="name" required maxLength={100} />
         </label>

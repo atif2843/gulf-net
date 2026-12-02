@@ -9,7 +9,8 @@ test("Vite development server handles contact requests without a Vercel deployme
   const originalFetch = globalThis.fetch;
   process.env.RESEND_API_KEY = "test-key";
   const sent = [];
-  globalThis.fetch = async (_url, options) => {
+  globalThis.fetch = async (url, options) => {
+    if (String(url).includes("supabase")) return Response.json({}, { status: 201 });
     sent.push(JSON.parse(options.body));
     return Response.json({ id: "test-message" });
   };

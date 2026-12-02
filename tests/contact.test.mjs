@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { after, test } from "node:test";
-import handler from "../api/contact.ts";
+import handler, { handleContact } from "../api/contact.ts";
 import { solutions } from "../src/data/solutions.ts";
 
 const originalFetch = globalThis.fetch;
@@ -34,6 +34,31 @@ async function request(body, method = "POST", contentType = "application/json") 
   await handler({ method, headers: { "content-type": contentType }, body }, res);
   return res;
 }
+
+test("a failing admin inbox save never fails the visitor's submission", async () => {
+  globalThis.fetch = async () => Response.json({ id: "test-message" });
+  const originalError = console.error;
+  const logs = [];
+  console.error = (...parts) => logs.push(parts.join(" "));
+  const stored = [];
+  const res = {
+    statusCode: 200,
+    setHeader() {},
+    end(value) { this.body = JSON.parse(value); },
+  };
+  try {
+    await handleContact({ method: "POST", headers: { "content-type": "application/json" }, body: enquiry }, res, "test-key", async (row) => {
+      stored.push(row);
+      throw new Error("database down with visitor@example.com");
+    });
+  } finally {
+    console.error = originalError;
+  }
+  assert.equal(res.statusCode, 200);
+  assert.equal(stored[0].email, enquiry.email);
+  assert.equal(logs.length, 1);
+  assert.doesNotMatch(logs[0], /visitor@example\.com/);
+});
 
 test("sends the enquiry and a safely rendered confirmation to the visitor", async () => {
   process.env.RESEND_API_KEY = "test-key";

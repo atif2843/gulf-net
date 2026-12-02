@@ -2,6 +2,8 @@ import type { IncomingMessage, ServerResponse } from "node:http";
 import { Resend } from "resend";
 import { solutions } from "../src/data/solutions.ts";
 import { confirmationEmail } from "../src/server/confirmationEmail.ts";
+import { adminDatabase } from "../src/server/adminAuth.ts";
+import { saveEnquiry, type NewEnquiry } from "../src/server/enquiries.ts";
 
 type ContactRequest = IncomingMessage & { body?: unknown };
 
@@ -26,10 +28,15 @@ export default async function handler(req: ContactRequest, res: ServerResponse) 
   return handleContact(req, res, process.env.RESEND_API_KEY);
 }
 
+async function storeEnquiry(enquiry: NewEnquiry) {
+  await saveEnquiry(adminDatabase(), enquiry);
+}
+
 export async function handleContact(
   req: ContactRequest,
   res: ServerResponse,
   apiKey: string | undefined,
+  store: (enquiry: NewEnquiry) => Promise<void> = storeEnquiry,
 ) {
   if (req.method !== "POST") {
     res.setHeader("Allow", "POST");
@@ -114,6 +121,13 @@ export async function handleContact(
     console.error("Failed to reach Resend for a contact enquiry.");
     respond(res, 502, "The enquiry service could not confirm your message.");
     return;
+  }
+
+  // The admin inbox is best effort so a database outage never loses or fails an enquiry that was emailed.
+  try {
+    await store({ name, company, email, phone, service, message });
+  } catch {
+    console.error("A contact enquiry could not be stored for the admin inbox.");
   }
 
   let confirmationAccepted = false;

@@ -6,6 +6,11 @@ import path from 'node:path'
 
 import siteConfiguration from './.figma/make/site.json'
 import { handleContact } from './api/contact.ts'
+import adminAuthHandler from './api/admin-auth.ts'
+import adminHandler from './api/admin.ts'
+import adminLoginHandler from './api/admin-login.ts'
+import adminAnalyticsHandler from './api/admin-analytics.ts'
+import adminEnquiriesHandler from './api/admin-enquiries.ts'
 
 
 // Vite config — https://vitejs.dev/config/
@@ -23,6 +28,7 @@ export default defineConfig(({ mode }) => {
 react(),
       tailwindcss(),
       localContactEndpoint(),
+      localAdminEndpoint(),
       figmaSiteConfiguration(siteConfiguration),
       figmaErrorOverlayReplay(),
       figmaReactRefreshBoundaryFallback(),
@@ -97,6 +103,77 @@ function localContactEndpoint(): Plugin {
           return
         }
         await handleContact(Object.assign(req, { body }), res, apiKey)
+      })
+    },
+  }
+}
+
+function localAdminEndpoint(): Plugin {
+  return {
+    name: 'local-admin-endpoint',
+    apply: 'serve',
+    configureServer(server) {
+      const env = loadEnv(server.config.mode, server.config.envDir || server.config.root, '')
+      for (const key of ['AUTH_URL', 'AUTH_SECRET', 'SUPABASE_URL', 'SUPABASE_PUBLISHABLE_KEY', 'SUPABASE_SERVICE_ROLE_KEY', 'GA4_PROPERTY_ID', 'GA4_CLIENT_EMAIL', 'GA4_PRIVATE_KEY', 'RESEND_API_KEY', 'ENQUIRY_REPLY_FROM']) {
+        if (!process.env[key] && env[key]) process.env[key] = env[key]
+      }
+      if (!process.env.AUTH_URL) process.env.AUTH_URL = `http://localhost:${server.config.server.port || 8443}`
+      server.middlewares.use(async (req, res, next) => {
+        const url = new URL(req.url || '/', 'http://localhost')
+        if (url.pathname.startsWith('/api/admin/analytics/') || url.pathname === '/api/admin-analytics') {
+          await adminAnalyticsHandler(req, res)
+          return
+        }
+        if (url.pathname === '/api/admin/enquiries' || url.pathname === '/api/admin-enquiries') {
+          await adminEnquiriesHandler(req, res)
+          return
+        }
+        if (url.pathname === '/admin/analytics' || url.pathname === '/api/admin') {
+          await adminHandler(req, res)
+          return
+        }
+        let action: string | null = null
+        if (url.pathname === '/admin/login' || url.pathname === '/api/admin-login') {
+          await adminLoginHandler(req, res)
+          return
+        } else if (url.pathname.startsWith('/api/auth/')) {
+          action = url.pathname.slice('/api/auth/'.length)
+        } else if (url.pathname === '/api/admin-auth') {
+          action = url.searchParams.get('auth')
+        } else {
+          return next()
+        }
+        if (req.method === 'POST') {
+          if (!req.headers['content-type']?.toLowerCase().startsWith('application/x-www-form-urlencoded')) {
+            res.statusCode = 415
+            res.end('Unsupported content type.')
+            return
+          }
+          const chunks: Buffer[] = []
+          let length = 0
+          try {
+            for await (const chunk of req) {
+              const buffer = Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk)
+              length += buffer.length
+              if (length > 16384) {
+                res.statusCode = 413
+                res.end('Request is too large.')
+                return
+              }
+              chunks.push(buffer)
+            }
+          } catch {
+            console.error('Unable to read administrator request.')
+            if (!res.writableEnded) {
+              res.statusCode = 400
+              res.end('Unable to read request.')
+            }
+            return
+          }
+          Object.assign(req, { body: Buffer.concat(chunks).toString('utf8') })
+        }
+        req.url = `${url.pathname}?${url.searchParams.toString()}`
+        await adminAuthHandler(Object.assign(req, { query: { auth: action ?? undefined } }), res)
       })
     },
   }

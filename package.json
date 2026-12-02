@@ -10,6 +10,10 @@
     "format": "oxfmt"
   },
   "dependencies": {
+    "@auth/core": "^0.41.3",
+    "@google-analytics/data": "^7.3.0",
+    "@supabase/supabase-js": "^2.120.0",
+    "google-auth-library": "^11.3.4",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "resend": "^6.41.0"

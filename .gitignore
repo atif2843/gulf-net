@@ -4,3 +4,13 @@ dist
 .env
 .env.*
 !.env.example
+CLAUDE.md
+analytic.MD
+AGENTS.md
+GULF_NET_Website_Build_Prompt.md
+test/
+supabase/
+.vscode/
+.playwright-mcp/
+.figma/
+

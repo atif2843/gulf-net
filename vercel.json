@@ -1,7 +1,17 @@
 {
   "functions": {
     "api/contact.ts": {
-      "includeFiles": "src/{data/solutions.ts,server/confirmationEmail.ts}"
+      "includeFiles": "src/{data/solutions.ts,server/confirmationEmail.ts,server/adminAuth.ts,server/enquiries.ts}"
+    },
+    "api/admin*.ts": {
+      "includeFiles": "src/server/{adminAuth.ts,adminLayout.ts,adminDashboard.ts,analyticsReports.ts,enquiries.ts}"
     }
-  }
+  },
+  "rewrites": [
+    { "source": "/admin/login", "destination": "/api/admin-login" },
+    { "source": "/admin/analytics", "destination": "/api/admin" },
+    { "source": "/api/admin/enquiries", "destination": "/api/admin-enquiries" },
+    { "source": "/api/admin/analytics/:report", "destination": "/api/admin-analytics?report=:report" },
+    { "source": "/api/auth/:path*", "destination": "/api/admin-auth?auth=:path*" }
+  ]
 }
